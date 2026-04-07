@@ -1,5 +1,3 @@
-import 'dart:typed_data';
-
 import 'package:isar/isar.dart';
 
 // this line is needed ot generate file
@@ -11,5 +9,5 @@ class Note {
   Id id = Isar.autoIncrement;
   late String text;
 
-  late String imagePath; // stores path to the image file
+  // late String imagePath; // stores path to the image file
 }
